@@ -127,7 +127,7 @@ export default function App() {
           <textarea rows="4" placeholder="Your Message" value={form.msg} onChange={e => setForm({ ...form, msg: e.target.value })} />
           <button className="btn" style={{ width: "100%" }}>Send Message</button>
           {sent && <p style={{ textAlign: "center", marginTop: 12, color: "#00ff88" }}>{sent}</p>}
-          <p style={{ textAlign: "center", marginTop: 14 }}>📱 Instagram: @nikita_jadhav_.000 | 📍 hadapsar, Pune</p>
+          <p style={{ textAlign: "center", marginTop: 14 }}>📱 Instagram:  📍 Hadapsar, Pune</p>
         </form>
       </section>
 
