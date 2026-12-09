@@ -113,7 +113,7 @@ export default function App() {
           {projects.map((p, i) => (
             <div className="proj" key={i}>
               <img src={p.img} alt={p.title} />
-              <div><h3>{p.title}</h3><p>{p.desc}</p><a href="#" className="btn">View Project</a></div>
+              <div><h3>{p.title}</h3><p>{p.desc}</p><a href="https://nikita-portfolio-lovat.vercel.app/" target="_blank" className="btn">View Project</a></div>
             </div>
           ))}
         </div>
